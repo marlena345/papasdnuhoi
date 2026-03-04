@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днем Рождения, Папа!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a192f;
+            --bg-accent: #112240;
+            --text-gold: #e6f1ff;
+            --accent-blue: #64ffda;
+            --deep-blue: #1b2735;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+            color: var(--text-gold);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Плавный скролл */
+        html { scroll-behavior: smooth; }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        /* Эффект звезд на фоне */
+        #stars-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+        }
+
+        h1 { font-size: 4rem; letter-spacing: 2px; }
+        p { max-width: 600px; font-size: 1.2rem; opacity: 0.9; }
+
+        /* Декор кнопок */
+        .btn {
+            margin-top: 30px;
+            padding: 15px 40px;
+            border: 1px solid var(--accent-blue);
+            color: var(--accent-blue);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: rgba(100, 255, 218, 0.1);
+            box-shadow: 0 0 20px rgba(100, 255, 218, 0.2);
+        }
+
+        /* Блоки контента */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: var(--bg-accent);
+            padding: 40px;
+            border-radius: 15px;
+            width: 300px;
+            transition: transform 0.3s;
+            border-bottom: 3px solid var(--accent-blue);
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        /* Таймлайн или этапы */
+        .timeline {
+            max-width: 800px;
+            border-left: 2px solid var(--accent-blue);
+            padding-left: 30px;
+            text-align: left;
+        }
+
+        .timeline-item { margin-bottom: 50px; position: relative; }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -41px; top: 5px;
+            width: 20px; height: 20px;
+            background: var(--accent-blue);
+            border-radius: 50%;
+        }
+
+        footer { padding: 40px; text-align: center; opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+    <div id="stars-container"></div>
+
+    <section id="hero">
+        <h1 data-aos="fade-down" data-aos-duration="1500">Для лучшего Папы в мире</h1>
+        <p data-aos="fade-up" data-aos-duration="1500">Этот день принадлежит тебе. Мы подготовили небольшое путешествие по твоим достижениям и нашим чувствам.</p>
+        <a href="#about" class="btn" data-aos="zoom-in">Начать скролл</a>
+    </section>
+
+    <section id="about">
+        <h2 data-aos="fade-right">Почему ты — наш герой?</h2>
+        <div class="card-container">
+            <div class="card" data-aos="flip-left">
+                <h3>Мудрость</h3>
+                <p>Твои советы всегда попадают точно в цель и помогают найти выход.</p>
+            </div>
+            <div class="card" data-aos="flip-left" data-aos-delay="200">
+                <h3>Сила</h3>
+                <p>Не только физическая, но и внутренняя опора всей нашей семьи.</p>
+            </div>
+            <div class="card" data-aos="flip-left" data-aos-delay="400">
+                <h3>Доброта</h3>
+                <p>Твое чувство юмора и тепло делают наш дом самым уютным местом.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <h2 data-aos="fade-up">Важные моменты</h2>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-left">
+                <h3>Начало пути</h3>
+                <p>Твои первые успехи и фундамент, который ты заложил для всех нас.</p>
+            </div>
+            <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                <h3>Твои победы</h3>
+                <p>Мы гордимся каждым твоим профессиональным и личным достижением.</p>
+            </div>
+            <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+                <h3>Наше настоящее</h3>
+                <p>Спасибо за то, что ты рядом здесь и сейчас.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote" style="background: rgba(10, 25, 47, 0.5);">
+        <h2 data-aos="zoom-out-up" style="font-style: italic;">"Отец — это тот, на кого ты смотришь снизу вверх, независимо от того, насколько ты вырос."</h2>
+    </section>
+
+    <section id="final">
+        <h1 data-aos="zoom-in">С Днем Рождения!</h1>
+        <p data-aos="fade-up">Желаем крепкого здоровья, стальных нервов и бесконечного счастья. Мы тебя очень любим!</p>
+        <div style="margin-top: 40px; font-size: 3rem;">🥂🎂🎁</div>
+    </section>
+
+    <footer>
+        <p>© 2024 • Сделано с любовью для самого крутого папы</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Инициализация анимаций при скролле
+        AOS.init({ duration: 1000, once: false });
+
+        // Создание динамических звезд на фоне
+        const container = document.getElementById('stars-container');
+        for (let i = 0; i < 150; i++) {
+            const star = document.createElement('div');
+            star.style.position = 'absolute';
+            star.style.width = Math.random() * 3 + 'px';
+            star.style.height = star.style.width;
+            star.style.background = 'white';
+            star.style.borderRadius = '50%';
+            star.style.top = Math.random() * 100 + 'vh';
+            star.style.left = Math.random() * 100 + 'vw';
+            star.style.opacity = Math.random();
+            star.style.boxShadow = `0 0 ${Math.random() * 10}px white`;
+            container.appendChild(star);
+        }
+    </script>
+</body>
+</html>
